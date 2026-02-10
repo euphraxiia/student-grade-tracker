@@ -1,0 +1,7 @@
+com/gradetracker/algorithms/StatisticalAlgorithmsTest.class
+com/gradetracker/algorithms/SortingAlgorithmsTest.class
+com/gradetracker/services/StatisticsServiceTest.class
+com/gradetracker/models/StudentTest.class
+com/gradetracker/utils/ArrayUtilsTest.class
+com/gradetracker/algorithms/SearchAlgorithmsTest.class
+com/gradetracker/utils/GradeCalculatorTest.class

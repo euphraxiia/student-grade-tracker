@@ -1,0 +1,21 @@
+========================================
+    STUDENT GRADE REPORT
+========================================
+Student ID: {studentId}
+Name: {name}
+----------------------------------------
+Subject          Grade    Letter
+----------------------------------------
+{subjectLines}
+----------------------------------------
+Overall Average: {average}    {letter}
+Class Rank: {rank} of {classSize}
+Percentile: {percentile}th
+----------------------------------------
+Statistics:
+  Highest: {highest}
+  Lowest:  {lowest}
+  Median:  {median}
+  Std Dev: {stdDev}
+========================================
+
